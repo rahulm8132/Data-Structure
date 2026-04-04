@@ -1,0 +1,6 @@
+
+#how many types of argumentts we can pass
+1 positional argument
+2keyword 
+3default
+4.varible 
